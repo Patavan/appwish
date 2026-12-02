@@ -120,6 +120,28 @@
       "storeURL": "https://apps.apple.com/de/app/news-glance-pro/id6756825494"
     }
   ],
-  "vouchers": [],
-  "tests": []
+  "vouchers": [
+    {
+      "id": "ingrid-vollversion-1-monat",
+      "title": "1 Monat Vollversion · 8 Gutscheine",
+      "appName": "Ingrid",
+      "active": true,
+      "quantity": 8
+    },
+    {
+      "id": "ingrid-werbefrei-3-monate",
+      "title": "3 Monate werbefrei · 4 Gutscheine",
+      "appName": "Ingrid",
+      "active": true,
+      "quantity": 4
+    }
+  ],
+  "tests": [
+    {
+      "id": "ingrid-produkttest",
+      "title": "Software testen",
+      "appName": "Ingrid",
+      "active": true
+    }
+  ]
 }
