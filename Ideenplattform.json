@@ -127,7 +127,11 @@
       "appName": "Ink-Write",
       "active": true,
       "quantity": 8,
-      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
     },
     {
       "id": "ingrid-werbefrei-3-monate",
@@ -135,16 +139,24 @@
       "appName": "Ink-Write",
       "active": true,
       "quantity": 4,
-      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
     }
   ],
   "tests": [
     {
       "id": "ingrid-produkttest",
-      "title": "Software testen",
+      "title": "Tester für macOS gesucht",
       "appName": "Ink-Write",
       "active": true,
-      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229",
+      "platforms": [
+        "Mac"
+      ],
+      "quantity": 1
     }
   ]
 }
