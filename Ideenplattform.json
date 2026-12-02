@@ -124,24 +124,27 @@
     {
       "id": "ingrid-vollversion-1-monat",
       "title": "1 Monat Vollversion · 8 Gutscheine",
-      "appName": "Ingrid",
+      "appName": "Ink-Write",
       "active": true,
-      "quantity": 8
+      "quantity": 8,
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
     },
     {
       "id": "ingrid-werbefrei-3-monate",
       "title": "3 Monate werbefrei · 4 Gutscheine",
-      "appName": "Ingrid",
+      "appName": "Ink-Write",
       "active": true,
-      "quantity": 4
+      "quantity": 4,
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
     }
   ],
   "tests": [
     {
       "id": "ingrid-produkttest",
       "title": "Software testen",
-      "appName": "Ingrid",
-      "active": true
+      "appName": "Ink-Write",
+      "active": true,
+      "storeURL": "https://apps.apple.com/de/app/ink-write/id6837663229"
     }
   ]
 }
